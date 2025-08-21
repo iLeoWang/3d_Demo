@@ -90,7 +90,7 @@ sphere.castShadow = true;
 
 sphereGroup.add(sphere);
 
-// // 创建平面
+// // 创建平面    fefefffef
 const planeGeometry = new THREE.PlaneBufferGeometry(20, 20);
 const plane = new THREE.Mesh(planeGeometry, spherematerial);
 plane.position.set(0, -1, 0);
